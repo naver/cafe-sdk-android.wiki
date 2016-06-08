@@ -1,4 +1,4 @@
-This page is guide document of NAVER CAFE SDK
+This page is guide document of NAVER CAFE SDK for Android
 
 * [Introduction Page](http://m.cafe.naver.com/cafe/sdk)
 * [Introduction Video]()
