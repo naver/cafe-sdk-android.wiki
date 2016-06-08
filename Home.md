@@ -1,6 +1,6 @@
 This page is guide document of NAVER CAFE SDK
 
-* [update notes](https://github.com/naver/cafe-sdk-android/blob/master/CHANGELOG.md)
+* [Update notes](https://github.com/naver/cafe-sdk-android/blob/master/CHANGELOG.md)
 
 ### [한국어]
 
