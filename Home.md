@@ -1,16 +1,16 @@
-This page is guide document of NAVER CAFE SDK
+##This page is guide document of NAVER CAFE SDK
 
 
 
-## [한국어]
+### [한국어]
 
-## [English]
+### [English]
 
-## [중국어]
+### [중국어]
 
-## [일본어]
+### [일본어]
 
 
-### Connect us
+### contect us
 * NAVER CAFE : [http://cafe.naver.com/navercafesdk](http://cafe.naver.com/navercafesdk)
 * email : [dl_gamesdkpartner@navercorp.com](dl_gamesdkpartner@navercorp.com)
