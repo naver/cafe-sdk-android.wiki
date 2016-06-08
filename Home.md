@@ -6,9 +6,9 @@ This page is guide document of NAVER CAFE SDK
 
 ### [English]
 
-### [중국어]
+### [中文]
 
-### [일본어]
+### [日本語]
 
 
 ### contect us
