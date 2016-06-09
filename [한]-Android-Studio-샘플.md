@@ -1,4 +1,10 @@
-ㄹㄹ
+###제공된 샘플 실행해보기
+
+1. Android Stuido에서 sample/navercafesdk-sample-android-studio 폴더 안의 프로젝트를 open 합니다.
+
+2. build 합니다.
+
+3. 정상적으로 실행되는 것을 확인합니다.
 
 --------
 
