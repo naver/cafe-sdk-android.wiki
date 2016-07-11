@@ -172,3 +172,19 @@ public static void startVideoWrite(Activity activity, int menuId, String subject
    */
   Glink.startImageWrite(activity, 1, "title", "text", videoUri)
 ```
+
+
+--
+**11. stop**
+
+네이버카페SDK를 종료합니다.
+
+public static void stop(final Activity activity)
+
+```java
+
+   /**
+   * 카페 SDK를 종료합니다.
+   */
+  Glink.stop(activity)
+```
