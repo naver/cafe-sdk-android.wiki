@@ -128,7 +128,7 @@ public static void startWrite(Activity activity, int menuId, String subject, Str
    * @param subject 게시글 제목 (null이면 빈 제목으로 진입)
    * @param text 본문 (null이면 빈 본문으로 진입)
    */
-  public static void startWrite(activity, 1, "title", "text")
+  Glink.startWrite(activity, 1, "title", "text")
 ```
 
 
