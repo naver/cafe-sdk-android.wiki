@@ -188,3 +188,21 @@ public static void stop(final Activity activity)
    */
   Glink.stop(activity)
 ```
+
+
+--
+**12. isShowGlink**
+
+카페 SDK가 노출되어 있는지 체크합니다
+
+public static boolean isShowGlink(Activity activity)
+
+```java
+
+   /**
+   * 카페 SDK가 노출되어 있는지 체크합니다.
+   *
+   * @return true이면 노출된 상태이고, false이면 노출되지 않은 상태입니다.
+   */
+  Glink.isShowGlink(activity)
+```
