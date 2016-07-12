@@ -45,7 +45,7 @@ public static void setOnSdkStoppedListener(Glink.OnSdkStoppedListener onSdkStopp
 --
 **3. 앱스킴 Listener**
 
-앱스킴 리스너를 등록합니다. 
+앱스킴 Listener를 등록합니다. 
 
 자세한 내용은 [[App Scheme|[한] App Scheme]] 을 참조해주세요.
 
@@ -64,3 +64,87 @@ public static void setOnClickAppSchemeBannerListener(
     });
 ```
 
+
+
+--
+**4. 카페 가입 Listener**
+
+카페 가입 Listener를 등록합니다. 
+
+public static void setOnJoinedListener(Glink.OnJoinedListener onJoinedListener)
+
+```java
+
+   // 카페 가입 리스너를 설정.
+    Glink.setOnJoinedListener(new Glink.OnJoinedListener() {
+      @Override public void onJoined() {
+        Toast.makeText(MainActivity.this, "카페에 가입하였습니다.", Toast.LENGTH_SHORT).show();
+      }
+    });
+```
+
+--
+**5. 게시글 등록 Listener**
+
+게시글 등록 Listener를 등록합니다. 
+
+public static void setOnPostedArticleListener(
+      Glink.OnPostedArticleListener onPostedArticleListener)
+
+```java
+
+   /** 게시글 등록 Listener를 설정.
+     * @param menuId 게시글이 등록된 menuId
+     * @param imageCount 첨부한 image 갯수
+     * @param videoCount 첨부한 video 갯수
+     **/
+    Glink.setOnPostedArticleListener(new Glink.OnPostedArticleListener() {
+      @Override public void onPostedArticle(int menuId, int imageCount, int videoCount) {
+        String message = String.format("게시글이 작성되었습니다. (from listener, 메뉴: %d)", menuId);
+        Toast.makeText(MainActivity.this, message, Toast.LENGTH_SHORT).show();
+      }
+    });
+```
+
+
+--
+**6. 댓글 등록 Listener**
+
+댓글 등록 Listener를 등록합니다. 
+
+public static void setOnPostedCommentListener(
+      Glink.OnPostedCommentListener onPostedCommentListener)
+
+```java
+
+   // 댓글 등록 리스너를 설정.
+    Glink.setOnPostedCommentListener(new Glink.OnPostedCommentListener() {
+      @Override public void onPostedComment(int articleId) {
+        String message = String.format("댓글이 작성되었습니다. (from listener, 게시글: %d)", articleId);
+        Toast.makeText(MainActivity.this, message, Toast.LENGTH_SHORT).show();
+      }
+    });
+```
+
+
+--
+>해당 기능은 NAVER CAFE SDK 1.7.0 이상부터 지원합니다.
+
+**7. 투표 완료 Listener**
+
+투표 완료 Listener를 등록합니다. 
+
+투표가 있는 게시글에서 투표를 하였을 시 발생합니다.
+
+public static void setOnVotedListener(Glink.OnVotedListener listener)
+
+```java
+
+   // 투표 완료 리스너를 설정.
+    Glink.setOnVotedListener(new Glink.OnVotedListener() {
+      @Override public void onVoted(int articleId) {
+        String message = String.format("투표가 완료 되었습니다. (from listener, 게시글: %d)", articleId);
+        Toast.makeText(MainActivity.this, message, Toast.LENGTH_SHORT).show();
+      }
+    });
+```
