@@ -148,3 +148,52 @@ public static void setOnVotedListener(Glink.OnVotedListener listener)
       }
     });
 ```
+
+
+--
+>해당 기능은 NAVER CAFE SDK 1.6.0 이상부터 지원합니다.
+
+**8. 위젯 스크린샷 버튼 클릭 Listener**
+
+위젯 스크린샷 버튼 클릭 Listener를 등록합니다. [[위젯|[한] 위젯]]을 참조해 주세요.
+
+위젯에서 스크린샷 버튼을 클릭 시에 발생하는 이벤트. 
+
+(해당 이벤트에 스크린샷을 찍는 기능을 넣어야 스크린샷이 동작합니다)
+
+
+public static void setOnWidgetScreenshotClickListener(Glink.OnWidgetScreenshotClickListener onWidgetScreenshotClickListener);
+```java
+
+  /**
+   * 위젯 스크린샷 버튼 클릭 리스너를 설정합니다.
+   */
+  Glink.setOnWidgetScreenshotClickListener(new Glink.OnWidgetScreenshotClickListener() {
+      @Override public void onScreenshotClick() {
+        //TODO 스크린 캡쳐 및 CAFE SDK 실행. (아래는 sudo 코드)
+        String uri = screenCapture();
+        Glink.startImageWrite(getActivity(), "title", uri);
+      }
+    });
+```
+
+
+--
+>해당 기능은 NAVER CAFE SDK 1.7.0 이상부터 지원합니다.
+
+**9. 녹화 완료 Listener**
+
+녹화 완료 Linstener를 등록합니다.
+
+녹화 완료시 이벤트가 발생합니다.
+
+public static void setOnRecordFinishListener(OnRecordFinishListener onRecordFinishListener) 
+```java
+
+  //녹화 완료 리스너 등록
+  Glink.setOnRecordFinishListener(new Glink.OnRecordFinishListener() {
+      @Override public void onRecordFinished(String uri) {
+        Glink.startVideoWrite(MainActivity.this, -1, "title", "subject", uri);
+      }
+    });
+```
