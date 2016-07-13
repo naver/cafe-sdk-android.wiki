@@ -190,7 +190,11 @@ public static void setOnWidgetScreenshotClickListener(Glink.OnWidgetScreenshotCl
 public static void setOnRecordFinishListener(OnRecordFinishListener onRecordFinishListener) 
 ```java
 
-  //녹화 완료 리스너 등록
+  /** 녹화 완료 리스너 등록
+   * 동영상 녹화 기능을 사용 할지 결정한다
+   *
+   * @param uri 동영상이 녹화된 파일 경로에 대한 uri
+   */
   Glink.setOnRecordFinishListener(new Glink.OnRecordFinishListener() {
       @Override public void onRecordFinished(String uri) {
         Glink.startVideoWrite(MainActivity.this, -1, "title", "subject", uri);
