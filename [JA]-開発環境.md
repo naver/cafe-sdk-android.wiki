@@ -11,7 +11,7 @@ NAVER Cafe SDKをアプリに組み込むには、以下の先行作業が必要
 ### 開発ツール
 
 * IDE: Android Studio、またはEclipse
-* Android Support Library v7
+* Android Support Library v4
 * ゲームエンジン(Unity, Unreal, Cocos2d-x)別の要件
 
 ### ライブラリ
