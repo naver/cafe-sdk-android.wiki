@@ -12,7 +12,7 @@
 ### 开发工具
 
 * IDE: Android Studio或Eclipse
-* Android Support Library v7
+* Android Support Library v4
 * 各种游戏引擎(Unity, Unreal, Cocos2d-x)要求事项
 
 
