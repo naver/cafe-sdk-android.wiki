@@ -12,7 +12,7 @@ You must perform the steps below before you integrate the NAVER Cafe SDK into yo
 ### Development Tools
 
 * IDE: Android Studio or Eclipse
-* Android Support Library v7
+* Android Support Library v4
 * Requirements by game engine (Unity, Unreal, and Cocos2d-x)
 
 ### Libraries
