@@ -26,5 +26,7 @@ NAVER Cafe SDKを使用するには、以下のライブラリをプロジェク
 |Google Gson|NAVER Cafe SDKライブラリファイルに含まれています(2.3.1バージョン). [[ダウンロード](http://mvnrepository.com/artifact/com.google.code.gson/gson)]|
 |Glide|NAVER Cafe SDKライブラリファイルに含まれています(3.6.1バージョン). [[ダウンロード](http://mvnrepository.com/artifact/com.github.bumptech.glide/glide)]|
 |Otto|NAVER Cafe SDKライブラリファイルに含まれています(1.3.8バージョン). [[ダウンロード](http://mvnrepository.com/artifact/com.squareup/otto)]|
+|hmac|NAVER Cafe SDKライブラリファイルに含まれています(2.3.1バージョン). |
+
 
 
