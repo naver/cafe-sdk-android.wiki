@@ -27,5 +27,6 @@ To use the NAVER Cafe SDK, you need to add the following libraries to your proje
 |Google Gson|Included in the NAVER Cafe SDK library (version 2.3.1). [[Download](http://mvnrepository.com/artifact/com.google.code.gson/gson)]|
 |Glide|Included in the NAVER Cafe SDK library (version 3.6.1). [[Download](http://mvnrepository.com/artifact/com.github.bumptech.glide/glide)]|
 |Otto|Included in the NAVER Cafe SDK library (version 1.3.8). [[Download](http://mvnrepository.com/artifact/com.squareup/otto)]|
+|hmac|Included in the NAVER Cafe SDK library (version 2.3.1). |
 
 
