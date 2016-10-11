@@ -44,6 +44,16 @@
        android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
 ```
 
+> 글로벌 카페를 사용할 경우 아래의 activity가 추가되어야 한다
+
+```xml
+      <activity
+        android:name="com.naver.glink.android.sdk.login.neoid.NeoIdInAppBrowserActivity"
+        android:configChanges="keyboardHidden|screenSize|orientation"
+        android:label="NeoId In-app"
+        android:screenOrientation="sensor"/>
+```
+
 ### 네이버 카페 SDK 초기화
 
 네이버 카페 SDK 초기화 옵션은 다음과 같이 메인 액티비티의 onCreate() 메서드에 설정한다. init() 메서드는 네이버 카페 SDK 초기화하는 메서드다.
@@ -63,7 +73,7 @@ public class MainActivity extends Activity {
     final int cafeId = 28290504;
     final String clientId = "197CymaStozo7X5r2qR5";
     final String clientSecret = "evCgKH1kJL";
-    Glink.init(clientId, clientSecret, cafeId);
+    Glink.init(this, clientId, clientSecret, cafeId);
     ...
 }
 ```
