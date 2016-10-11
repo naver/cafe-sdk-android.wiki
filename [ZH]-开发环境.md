@@ -28,5 +28,6 @@
 |Google Gson|包括在NAVER Cafe SDK库文件。(2.3.1版本) [[下载](http://mvnrepository.com/artifact/com.google.code.gson/gson)]|
 |Glide|包括在NAVER Cafe SDK库文件。(3.6.1版本) [[下载](http://mvnrepository.com/artifact/com.github.bumptech.glide/glide)]|
 |Otto|包括在NAVER Cafe SDK库文件。(1.3.8版本) [[下载](http://mvnrepository.com/artifact/com.squareup/otto)]|
+|hmac|包括在NAVER Cafe SDK库文件。(2.3.1版本) |
 
 
