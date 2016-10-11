@@ -42,6 +42,12 @@ Add activity settings to the **AndroidManifest.xml** file in the sample project 
        android:name="com.naver.glink.android.sdk.ui.VideoPlayActivity"
        android:screenOrientation="sensorLandscape"
        android:theme="@android:style/Theme.Translucent.NoTitleBar.Fullscreen"/>
+
+    <activity
+        android:name="com.naver.glink.android.sdk.login.neoid.NeoIdInAppBrowserActivity"
+        android:configChanges="keyboardHidden|screenSize|orientation"
+        android:label="NeoId In-app"
+        android:screenOrientation="sensor"/>
 ```
 
 ### Initialize the NAVER Cafe SDK
@@ -63,7 +69,7 @@ public class MainActivity extends Activity {
     final int cafeId = 28290504;
     final String clientId = "197CymaStozo7X5r2qR5";
     final String clientSecret = "evCgKH1kJL";
-    Glink.init(clientId, clientSecret, cafeId);
+    Glink.init(this, clientId, clientSecret, cafeId);
     ...
 }
 ```
