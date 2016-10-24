@@ -49,7 +49,7 @@ NAVER Loginで使用するアクティビティとNAVER Cafe SDKで使用する�
 NAVER Cafe SDKを初期化するには、init()メソッドを使用します。
 
 ```java
-public static void init(String clientId, String clientSecret, int cafeId);
+public static void init(Activity activity, String clientId, String clientSecret, int cafeId);
 ```
 
 NAVER Cafe SDK初期化の実装例を示します。
@@ -70,6 +70,6 @@ public class MainActivity extends Activity {
     final int cafeId = 28290504;
     final String clientId = "197CymaStozo7X5r2qR5";
     final String clientSecret = "evCgKH1kJL";
-    Glink.init(clientId, clientSecret, cafeId);
+    Glink.init(this, clientId, clientSecret, cafeId);
 }
 ```
