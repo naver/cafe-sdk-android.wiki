@@ -49,7 +49,7 @@
 若想初始化NAVER Cafe SDK ,使用 init()方法。
 
 ```java
-public static void init(String clientId, String clientSecret, int cafeId);
+public static void init(Activity activity, String clientId, String clientSecret, int cafeId);
 ```
 
 以下是NAVER Cafe SDK初始化的举例。
@@ -70,6 +70,6 @@ public class MainActivity extends Activity {
     final int cafeId = 28290504;
     final String clientId = "197CymaStozo7X5r2qR5";
     final String clientSecret = "evCgKH1kJL";
-    Glink.init(clientId, clientSecret, cafeId);
+    Glink.init(this, clientId, clientSecret, cafeId);
 }
 ```
