@@ -49,7 +49,7 @@ Add activities used in NAVER Login and the NVER Cafe SDK.
 Use the init() method to initialize the NAVER Cafe SDK.
 
 ```java
-public static void init(String clientId, String clientSecret, int cafeId);
+public static void init(Activity activity, String clientId, String clientSecret, int cafeId);
 ```
 
 The following code shows an example of how to initialize the NAVER Cafe SDK.
@@ -70,6 +70,6 @@ public class MainActivity extends Activity {
     final int cafeId = 28290504;
     final String clientId = "197CymaStozo7X5r2qR5";
     final String clientSecret = "evCgKH1kJL";
-    Glink.init(clientId, clientSecret, cafeId);
+    Glink.init(this, clientId, clientSecret, cafeId);
 }
 ```
