@@ -14,6 +14,9 @@
 -keep class com.naver.glink.** { *; }
 -keep interface com.naver.glink.** { *; }
 
+-keep class com.naver.plug.** { *; }
+-keep interface com.naver.plug.** { *; }
+
 -keep class com.nhn.** { *; }
 -keep interface com.nhn.** { *; }
 
